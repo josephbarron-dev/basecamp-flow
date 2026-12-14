@@ -1,0 +1,21 @@
+# Windows clutter
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Editor and tool clutter
+.vscode/
+*.tmp
+*.swp
+
+# Secrets never go in this repo
+.env
+.env.*
+*.key
+*.pem
+
+# Claude Code's own per-machine settings
+.claude/settings.local.json
+
+# Engine and build output: added during Plan for the chosen engine or language
