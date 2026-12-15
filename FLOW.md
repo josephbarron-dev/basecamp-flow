@@ -46,6 +46,7 @@ These are plain words typed in chat, not slash commands, so they can't clash wit
 6. gear check: compare the installed skills, agents, connections and hooks with the toolbox list, and report anything unknown, broken or out of date.
 7. handoff: turn an approved idea into an Expedition folder with its own START.md, ready for a new chat.
 8. setup: set up this device, or update it after taking a new version, by following the README's "Set up on a new PC" one step at a time. First list what will be moved and copied into ~\.claude, then wait for the message "install basecamp setup". Move anything that would be replaced into a new dated backup folder; never overwrite or delete. On an update, copy This device and About me back from the backup, every line. Finish by setting the tracker's setup line to 🟢 Done with the date, adding a line to log.md, committing and pushing, then asking for a new chat and gear check.
+9. update: take a newer official version into this copy, by following the README's "Official releases" steps one at a time. Download nothing until the message "download basecamp update", and copy nothing until "install basecamp update". Never copy over a record (the README lists them), never delete, never force-push, and leave every file the official version didn't change alone, including skills and agents of your own. Finish by asking for a new chat and setup.
 
 ## Files
 

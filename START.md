@@ -30,4 +30,5 @@ Don't open research\ or the other folders unless the task points to them.
 
 - Windows with PowerShell.
 - Git: C:\Program Files\Git\cmd\git.exe. GitHub CLI: C:\Program Files\GitHub CLI\gh.exe. If a shell says either one isn't found, its PATH is older than the install, so use these full paths.
+- Windows PowerShell 5.1's > and Out-File change a file's bytes, so save downloads with Invoke-WebRequest -OutFile, gh release download or Git Bash. Write files in a repo with LF line endings, since Set-Content and Out-File write CRLF.
 - gh prompts that wait for Enter stall in the app's terminal panel. Run them from Claude's own shell instead, and give the user the one-time code to approve in the browser.

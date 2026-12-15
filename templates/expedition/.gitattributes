@@ -1,2 +1,5 @@
-# Store text with consistent line endings; Git converts for Windows on checkout.
-* text=auto
+# Store and check out every text file with LF line endings, on every PC, whatever core.autocrlf says.
+* text=auto eol=lf
+# cmd.exe misreads batch files without CRLF, so they keep it.
+*.bat text eol=crlf
+*.cmd text eol=crlf

@@ -20,7 +20,7 @@ Once the plan is approved, each part gets its own line under Execute.
 
 ## From Basecamp
 
-What you settled and approved in Basecamp, as it was handed off:
+What you settled and approved in Basecamp, as it was handed off. The rest of the idea (its vision, facts and the like) is in research\{{DATE}}-{{FOLDER}}-handoff.md.
 
 {{BASECAMP_PLAN}}
 

@@ -30,3 +30,4 @@ Don't open research, assets or src unless the task points to them.
 
 - Windows with PowerShell. Device rules are in the global CLAUDE.md's This device section. GitHub is the backup, so commit and push whenever a part or phase finishes.
 - Git: C:\Program Files\Git\cmd\git.exe. GitHub CLI: C:\Program Files\GitHub CLI\gh.exe. Use these full paths if a shell says either one isn't found.
+- Windows PowerShell 5.1's > and Out-File change a file's bytes, so save downloads with Invoke-WebRequest -OutFile, gh release download or Git Bash. Write files in a repo with LF line endings, since Set-Content and Out-File write CRLF.
